@@ -24,6 +24,7 @@ def main(divisions: int) -> tuple[list[float], list]:
         for p2 in range(divisions + 1):
             if p1 == p2: # Cannot be in the same position to make calculations easier.
                 trend2.append(0)
+                continue
             p3 = person3(p1, p2)
             total = 0
             for pos3 in p3:
